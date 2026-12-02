@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:04:43Z",
+  "generated_at": "2026-12-02T15:07:41Z",
   "rowers": {
     "pete": {
       "journey_id": "dover-calais",
@@ -11,13 +11,13 @@
         51.08507391497153,
         1.42371078329996
       ],
-      "eta_date": "2027-04-07",
+      "eta_date": null,
       "completed": false,
       "rollover_m": 0,
       "stats": {
         "week_m": 0,
         "prev_week_m": 0,
-        "avg_pace_per_500": "2:34.1",
+        "avg_pace_per_500": null,
         "streak_days": 0,
         "best_streak_days": 4
       },
